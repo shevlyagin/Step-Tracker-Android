@@ -31,7 +31,7 @@ availability may be limited by the Appetize.io free plan.
 - **Statistics** — review monthly totals, daily average, maximum daily steps,
   best goal streak, estimated distance, and estimated calories burned.
 - **Goals** — view and update the daily step goal.
-- Navigate between all four screens with a Material 3 bottom navigation bar.
+- Navigate between all four screens using a Material 3 modal navigation drawer, accessible from the top app bar.
 - Display month names and numbers consistently, using the device locale for
   numeric formatting.
 
@@ -79,8 +79,9 @@ app/src/main/java/com/shevlyagin/steptracker/
   Compose state. A single instance is shared by all screens.
 - **`ui`** contains screen composables that receive application data and
   callbacks, plus local input state, formatting, and the Material 3 theme.
-- **`navigation`** defines serializable Navigation3 route keys, the navigation
-  back stack, and the bottom navigation bar.
+- **`navigation`** defines serializable Navigation3 routes and manages the back
+  stack for all four screens. It also provides the Material 3 modal navigation
+  drawer.
 - **`app/src/test`** contains local JVM unit tests for the model, calculations,
   shared state, input validation, formatting, and navigation stack behavior.
 
